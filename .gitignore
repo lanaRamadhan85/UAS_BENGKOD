@@ -1,0 +1,8 @@
+UAS_DS_BENGKOD.csv
+UAS_Bengkel_Koding_Luly_Angga_Ramadhan.ipynb
+*.pdf
+penjelasan_colab_uas.txt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
